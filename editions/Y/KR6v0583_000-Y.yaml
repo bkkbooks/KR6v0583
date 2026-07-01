@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0583/y/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 攝大乘論講記
+  edition:
+    short: 'y'
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y06/Y06n0006.xml
+    old_id: Y06n0006
+hash: sha256:b823ad29012b6df4a2cf409355c4ad7fa9b66ffc2905fb10a857209258218277

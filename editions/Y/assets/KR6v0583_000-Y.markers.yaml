@@ -1,0 +1,11 @@
+canonical_identifier: bkk:krp/KR6v0583/Y/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: old, offset: 0, content: '', id: KR6v0583_Y_000-0001a, 'n': 0001a, ed: 'Y', source_xml_id: Y06.0006.0001a.old}
+  - {type: page-break, offset: 0, content: '', id: KR6v0583_Y_000-0001a_dup2, 'n': 0001a, ed: 'Y', source_xml_id: Y06.0006.0001a}
+  - {type: line-break, offset: 0, content: '', id: KR6v0583_Y_000-0001a01, ed: 'Y', 'n': 0001a01}
+  - {type: line-break, offset: 0, content: '', id: KR6v0583_Y_000-0001a01_dup2, ed: 'Y', 'n': 0001a01}
+  body: []
+  back: []
+hash: sha256:926879d419309ed414e4f036a539e5f14f9bf618ef96210e662bd8eafe1e0a41

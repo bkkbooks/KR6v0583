@@ -1,0 +1,2998 @@
+canonical_identifier: bkk:krp/KR6v0583/Y/v1
+canonical_location: https://kanripo.org/bkk/KR6v0583/Y/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 攝大乘論講記
+  identifiers:
+    krp: KR6v0583
+    cbeta: Y06n0006
+    cbeta_old_id: Y06n0006
+    authorityid: CA0008325
+    json_key: Y0006
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y06/Y06n0006.xml
+    old_id: Y06n0006
+  edition:
+    short: 'Y'
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0583_000-Y.yaml, hash: 'sha256:b823ad29012b6df4a2cf409355c4ad7fa9b66ffc2905fb10a857209258218277'}
+  - {seq: 1, filename: KR6v0583_001-Y.yaml, hash: 'sha256:bb162f2ed4e39ddd03d6f2b9ff5ac080fdead7af5342557aae6ad0f65148bda2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0583_000-Y.markers.yaml, hash: 'sha256:926879d419309ed414e4f036a539e5f14f9bf618ef96210e662bd8eafe1e0a41'}
+  - {seq: 1, role: markers, filename: assets/KR6v0583_001-Y.markers.yaml, hash: 'sha256:fbab4fe67145615c6b73097fbc75dc0cfd2e9a126b7337e309b903e6587dddfb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-juan-start
+    span:
+    - body
+    - 0
+    - 174443
+  label: 攝大乘論講記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 懸論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-2
+    span:
+    - body
+    - 2
+    - 2
+  label: 一　釋題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-3
+    span:
+    - body
+    - 743
+    - 743
+  label: 二　本論與釋論及翻譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-4
+    span:
+    - body
+    - 1259
+    - 1259
+  label: 三　本論的組織
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-5
+    span:
+    - body
+    - 2326
+    - 2326
+  label: 四　攝論與阿毘達磨大乘經的關係
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-6
+    span:
+    - body
+    - 2933
+    - 2933
+  label: 五　攝論在無著師資學中的地位
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-7
+    span:
+    - body
+    - 4216
+    - 4216
+  label: 正釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-8
+    span:
+    - body
+    - 4218
+    - 4218
+  label: 第一章　序說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-9
+    span:
+    - body
+    - 4223
+    - 4223
+  label: 第一節　成立大乘是佛說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-10
+    span:
+    - body
+    - 4233
+    - 4233
+  label: 第一項　略標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-11
+    span:
+    - body
+    - 5739
+    - 5739
+  label: 第二項　顯大乘殊勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-12
+    span:
+    - body
+    - 7885
+    - 7885
+  label: 第三項　顯大乘是佛說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-13
+    span:
+    - body
+    - 8454
+    - 8454
+  label: 第四項　重頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-14
+    span:
+    - body
+    - 8611
+    - 8611
+  label: 第二節　攝大乘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-15
+    span:
+    - body
+    - 10514
+    - 10514
+  label: 第二章　所知依
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-16
+    span:
+    - body
+    - 10520
+    - 10520
+  label: 第一節　從聖教中安立阿賴耶識
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-17
+    span:
+    - body
+    - 10533
+    - 10533
+  label: 第一項　釋名以證本識之有體
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-18
+    span:
+    - body
+    - 10545
+    - 10545
+  label: 甲　阿賴耶教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-19
+    span:
+    - body
+    - 10550
+    - 10550
+  label: 一　引經證
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-20
+    span:
+    - body
+    - 11797
+    - 11797
+  label: 二　釋名義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-21
+    span:
+    - body
+    - 12959
+    - 12959
+  label: 乙　阿陀那教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-22
+    span:
+    - body
+    - 12964
+    - 12964
+  label: 一　引經證
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-23
+    span:
+    - body
+    - 13571
+    - 13571
+  label: 二　釋名義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-24
+    span:
+    - body
+    - 14522
+    - 14522
+  label: 丙　心教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-25
+    span:
+    - body
+    - 14525
+    - 14525
+  label: 一　引教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-26
+    span:
+    - body
+    - 14589
+    - 14589
+  label: 二　釋意
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-27
+    span:
+    - body
+    - 14592
+    - 14592
+  label: (一)　釋二種意
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-28
+    span:
+    - body
+    - 15909
+    - 15909
+  label: (二)　染意存在之理證
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-29
+    span:
+    - body
+    - 18133
+    - 18133
+  label: (三)　辨染意是有覆性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-30
+    span:
+    - body
+    - 18512
+    - 18512
+  label: 三　釋心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-31
+    span:
+    - body
+    - 19961
+    - 19961
+  label: 丁　聲聞異門教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-32
+    span:
+    - body
+    - 21121
+    - 21121
+  label: 戊　總結成立
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-33
+    span:
+    - body
+    - 21318
+    - 21318
+  label: 第二項　遮異釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-34
+    span:
+    - body
+    - 23073
+    - 23073
+  label: 第二節　在理論上成立阿賴耶識
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-35
+    span:
+    - body
+    - 23086
+    - 23086
+  label: 第一項　安立阿賴耶相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-36
+    span:
+    - body
+    - 23095
+    - 23095
+  label: 甲　三相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-37
+    span:
+    - body
+    - 24476
+    - 24476
+  label: 乙　熏習
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-38
+    span:
+    - body
+    - 25507
+    - 25507
+  label: 丙　本識與種子之同異
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-39
+    span:
+    - body
+    - 26298
+    - 26298
+  label: 丁　本識與染法更互為緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-40
+    span:
+    - body
+    - 27156
+    - 27156
+  label: 戊　本識與雜異諸法為因
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-41
+    span:
+    - body
+    - 27684
+    - 27684
+  label: 己　大乘甚深緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-42
+    span:
+    - body
+    - 27691
+    - 27691
+  label: 一　二種緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-43
+    span:
+    - body
+    - 30353
+    - 30353
+  label: 二　種子
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-44
+    span:
+    - body
+    - 34127
+    - 34127
+  label: 三　四緣料簡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-45
+    span:
+    - body
+    - 35698
+    - 35698
+  label: 第二項　抉擇賴耶為染淨依
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-46
+    span:
+    - body
+    - 35709
+    - 35709
+  label: 甲　總標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-47
+    span:
+    - body
+    - 36047
+    - 36047
+  label: 乙　煩惱雜染非賴耶不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-48
+    span:
+    - body
+    - 36057
+    - 36057
+  label: 一　轉識為煩惱熏習不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-49
+    span:
+    - body
+    - 36985
+    - 36985
+  label: 二　離欲後退煩惱雜染不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-50
+    span:
+    - body
+    - 37317
+    - 37317
+  label: 三　對治識生煩惱雜染不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-51
+    span:
+    - body
+    - 37933
+    - 37933
+  label: 丙　業雜染非賴耶不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-52
+    span:
+    - body
+    - 38332
+    - 38332
+  label: 丁　生雜染非賴耶不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-53
+    span:
+    - body
+    - 38341
+    - 38341
+  label: 一　約生位辨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-54
+    span:
+    - body
+    - 38346
+    - 38346
+  label: (一)　約非等引地辨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-55
+    span:
+    - body
+    - 38353
+    - 38353
+  label: (1)　結生相續不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-56
+    span:
+    - body
+    - 39615
+    - 39615
+  label: (2)　執受根身不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-57
+    span:
+    - body
+    - 39960
+    - 39960
+  label: (3)　識與名色互依不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-58
+    span:
+    - body
+    - 40200
+    - 40200
+  label: (4)　識食不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-59
+    span:
+    - body
+    - 40481
+    - 40481
+  label: (二)　約等引地解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-60
+    span:
+    - body
+    - 40487
+    - 40487
+  label: (1)　結生心種子不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-61
+    span:
+    - body
+    - 40989
+    - 40989
+  label: (2)　染善心種不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-62
+    span:
+    - body
+    - 41273
+    - 41273
+  label: (3)　出世心異熟不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-63
+    span:
+    - body
+    - 41885
+    - 41885
+  label: 二　約死位辨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-64
+    span:
+    - body
+    - 42160
+    - 42160
+  label: 戊　世間清淨非賴耶不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-65
+    span:
+    - body
+    - 42801
+    - 42801
+  label: 己　出世清淨非賴耶不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-66
+    span:
+    - body
+    - 42811
+    - 42811
+  label: 一　約出世心辨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-67
+    span:
+    - body
+    - 42817
+    - 42817
+  label: (一)　聞熏習非賴耶不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-68
+    span:
+    - body
+    - 43674
+    - 43674
+  label: (二)　辨聞熏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-69
+    span:
+    - body
+    - 43678
+    - 43678
+  label: (1)　因
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-70
+    span:
+    - body
+    - 44675
+    - 44675
+  label: (2)　所依
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-71
+    span:
+    - body
+    - 45588
+    - 45588
+  label: (3)　品類
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-72
+    span:
+    - body
+    - 45890
+    - 45890
+  label: (4)　體性與作用
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-73
+    span:
+    - body
+    - 49168
+    - 49168
+  label: 二　約滅定識辨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-74
+    span:
+    - body
+    - 49174
+    - 49174
+  label: (一)　正辨滅定識非賴耶不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-75
+    span:
+    - body
+    - 51116
+    - 51116
+  label: (二)　附論色心無間生為種不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-76
+    span:
+    - body
+    - 51739
+    - 51739
+  label: 庚　結成賴耶
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-77
+    span:
+    - body
+    - 51803
+    - 51803
+  label: 辛　別釋轉依非賴耶不成
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-78
+    span:
+    - body
+    - 52731
+    - 52731
+  label: 第三項　成立賴耶差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-79
+    span:
+    - body
+    - 52740
+    - 52740
+  label: 甲　總標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-80
+    span:
+    - body
+    - 52905
+    - 52905
+  label: 乙　三種差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-81
+    span:
+    - body
+    - 53393
+    - 53393
+  label: 丙　四種差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-82
+    span:
+    - body
+    - 53398
+    - 53398
+  label: 一　總標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-83
+    span:
+    - body
+    - 53434
+    - 53434
+  label: 二　引發差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-84
+    span:
+    - body
+    - 53615
+    - 53615
+  label: 三　異熟差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-85
+    span:
+    - body
+    - 53816
+    - 53816
+  label: 四　緣相差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-86
+    span:
+    - body
+    - 54032
+    - 54032
+  label: 五　相貌差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-87
+    span:
+    - body
+    - 54037
+    - 54037
+  label: (一)　總標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-88
+    span:
+    - body
+    - 54079
+    - 54079
+  label: (二)　共不共相與有受生無受生相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-89
+    span:
+    - body
+    - 55539
+    - 55539
+  label: (三)　麁重輕安相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-90
+    span:
+    - body
+    - 55799
+    - 55799
+  label: (四)　有無受盡相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-91
+    span:
+    - body
+    - 56218
+    - 56218
+  label: (五)　譬喻相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-92
+    span:
+    - body
+    - 56543
+    - 56543
+  label: (六)　具足不具足相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-93
+    span:
+    - body
+    - 56866
+    - 56866
+  label: 第四項　辨賴耶是無覆性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-94
+    span:
+    - body
+    - 57128
+    - 57128
+  label: 第三章　所知相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-95
+    span:
+    - body
+    - 57134
+    - 57134
+  label: 第一節　出體相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-96
+    span:
+    - body
+    - 57140
+    - 57140
+  label: 第一項　略釋三相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-97
+    span:
+    - body
+    - 57147
+    - 57147
+  label: 甲　總標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-98
+    span:
+    - body
+    - 57404
+    - 57404
+  label: 乙　依他起相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-99
+    span:
+    - body
+    - 59193
+    - 59193
+  label: 丙　遍計所執相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-100
+    span:
+    - body
+    - 59328
+    - 59328
+  label: 丁　圓成實相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-101
+    span:
+    - body
+    - 60506
+    - 60506
+  label: 第二項　廣成唯識
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-102
+    span:
+    - body
+    - 60513
+    - 60513
+  label: 甲　明一切無義成唯識
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-103
+    span:
+    - body
+    - 60522
+    - 60522
+  label: 一　出十一識體以攝法
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-104
+    span:
+    - body
+    - 60790
+    - 60790
+  label: 二　辨唯識無義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-105
+    span:
+    - body
+    - 60796
+    - 60796
+  label: (一)　譬喻顯示
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-106
+    span:
+    - body
+    - 61892
+    - 61892
+  label: (二)　教理比知
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-107
+    span:
+    - body
+    - 64126
+    - 64126
+  label: (三)　通釋妨難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-108
+    span:
+    - body
+    - 64131
+    - 64131
+  label: (1)　有色非識疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-109
+    span:
+    - body
+    - 64313
+    - 64313
+  label: (2)　色相堅住疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-110
+    span:
+    - body
+    - 65322
+    - 65322
+  label: (3)　自性和合疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-111
+    span:
+    - body
+    - 65685
+    - 65685
+  label: (4)　差別影現疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-112
+    span:
+    - body
+    - 66176
+    - 66176
+  label: 乙　安立三相成唯識
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-113
+    span:
+    - body
+    - 66184
+    - 66184
+  label: 一　約轉識能所成唯識
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-114
+    span:
+    - body
+    - 66193
+    - 66193
+  label: (一)　約多識論者說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-115
+    span:
+    - body
+    - 67888
+    - 67888
+  label: (二)　約一意識者說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-116
+    span:
+    - body
+    - 67895
+    - 67895
+  label: (1)　約一意識成立唯識
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-117
+    span:
+    - body
+    - 69342
+    - 69342
+  label: (2)　引經證成一意識
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-118
+    span:
+    - body
+    - 69925
+    - 69925
+  label: 二　約本識因果成唯識
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-119
+    span:
+    - body
+    - 72368
+    - 72368
+  label: 丙　成就四智成無義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-120
+    span:
+    - body
+    - 73880
+    - 73880
+  label: 第二節　釋名義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-121
+    span:
+    - body
+    - 73886
+    - 73886
+  label: 第一項　正釋三性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-122
+    span:
+    - body
+    - 75320
+    - 75320
+  label: 第二項　別辨遍計執性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-123
+    span:
+    - body
+    - 77665
+    - 77665
+  label: 第三節　辨一異
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-124
+    span:
+    - body
+    - 78170
+    - 78170
+  label: 第四節　辨品類
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-125
+    span:
+    - body
+    - 78176
+    - 78176
+  label: 第一項　總辨三性品類
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-126
+    span:
+    - body
+    - 78809
+    - 78809
+  label: 第二項　別辨遍計品類
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-127
+    span:
+    - body
+    - 79562
+    - 79562
+  label: 第三項　廣辨十種分別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-128
+    span:
+    - body
+    - 82166
+    - 82166
+  label: 第五節　釋妨難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-129
+    span:
+    - body
+    - 82172
+    - 82172
+  label: 第一項　異門無別難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-130
+    span:
+    - body
+    - 82492
+    - 82492
+  label: 第二項　名不稱體難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-131
+    span:
+    - body
+    - 84246
+    - 84246
+  label: 第三項　依他都無難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-132
+    span:
+    - body
+    - 84650
+    - 84650
+  label: 第六節　通契經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-133
+    span:
+    - body
+    - 84656
+    - 84656
+  label: 第一項　依三性通大乘經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-134
+    span:
+    - body
+    - 84666
+    - 84666
+  label: 甲　通方廣教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-135
+    span:
+    - body
+    - 84671
+    - 84671
+  label: 一　正釋三性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-136
+    span:
+    - body
+    - 86139
+    - 86139
+  label: 二　依他八喻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-137
+    span:
+    - body
+    - 87740
+    - 87740
+  label: 乙　通梵問經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-138
+    span:
+    - body
+    - 88151
+    - 88151
+  label: 丙　通阿毘達磨大乘經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-139
+    span:
+    - body
+    - 89951
+    - 89951
+  label: 丁　通餘經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-140
+    span:
+    - body
+    - 89955
+    - 89955
+  label: 一　長行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-141
+    span:
+    - body
+    - 90763
+    - 90763
+  label: 二　偈頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-142
+    span:
+    - body
+    - 91699
+    - 91699
+  label: 第二項　依四意趣四秘密決了一切佛言
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-143
+    span:
+    - body
+    - 93336
+    - 93336
+  label: 第三項　由三相造大乘法釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-144
+    span:
+    - body
+    - 97190
+    - 97190
+  label: 第四章　入所知相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-145
+    span:
+    - body
+    - 97197
+    - 97197
+  label: 第一節　長行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-146
+    span:
+    - body
+    - 97202
+    - 97202
+  label: 第一項　能入觀體
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-147
+    span:
+    - body
+    - 97817
+    - 97817
+  label: 第二項　誰能悟入
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-148
+    span:
+    - body
+    - 98405
+    - 98405
+  label: 第三項　何處能入
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-149
+    span:
+    - body
+    - 99058
+    - 99058
+  label: 第四項　由何能入
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-150
+    span:
+    - body
+    - 99065
+    - 99065
+  label: 甲　總標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-151
+    span:
+    - body
+    - 99251
+    - 99251
+  label: 乙　別釋三練磨心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-152
+    span:
+    - body
+    - 100466
+    - 100466
+  label: 丙　別釋斷四處
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-153
+    span:
+    - body
+    - 101261
+    - 101261
+  label: 第五項　由何云何而得悟入
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-154
+    span:
+    - body
+    - 102915
+    - 102915
+  label: 第六項　何所悟入如何悟入
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-155
+    span:
+    - body
+    - 104090
+    - 104090
+  label: 第七項　悟入所知相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-156
+    span:
+    - body
+    - 105856
+    - 105856
+  label: 第八項　悟入義利
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-157
+    span:
+    - body
+    - 107231
+    - 107231
+  label: 第九項　悟入依止
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-158
+    span:
+    - body
+    - 108581
+    - 108581
+  label: 第十項　云何修道
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-159
+    span:
+    - body
+    - 108836
+    - 108836
+  label: 第十一項　現觀差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-160
+    span:
+    - body
+    - 109645
+    - 109645
+  label: 第二節　偈頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-161
+    span:
+    - body
+    - 109650
+    - 109650
+  label: 第一項　本論自頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-162
+    span:
+    - body
+    - 110104
+    - 110104
+  label: 第二項　引分別瑜伽論頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-163
+    span:
+    - body
+    - 110432
+    - 110432
+  label: 第三項　引大乘莊嚴經論頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-164
+    span:
+    - body
+    - 111767
+    - 111767
+  label: 第五章　彼入因果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-165
+    span:
+    - body
+    - 111774
+    - 111774
+  label: 第一節　總明因果
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-166
+    span:
+    - body
+    - 113489
+    - 113489
+  label: 第二節　十門分別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-167
+    span:
+    - body
+    - 113496
+    - 113496
+  label: 第一項　長行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-168
+    span:
+    - body
+    - 113501
+    - 113501
+  label: 甲　數
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-169
+    span:
+    - body
+    - 115333
+    - 115333
+  label: 乙　相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-170
+    span:
+    - body
+    - 115335
+    - 115335
+  label: 一　六種最勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-171
+    span:
+    - body
+    - 115897
+    - 115897
+  label: 二　四句分別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-172
+    span:
+    - body
+    - 116103
+    - 116103
+  label: 丙　次第
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-173
+    span:
+    - body
+    - 116337
+    - 116337
+  label: 丁　訓詞
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-174
+    span:
+    - body
+    - 117355
+    - 117355
+  label: 戊　修習
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-175
+    span:
+    - body
+    - 117358
+    - 117358
+  label: 一　總辨五種修
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-176
+    span:
+    - body
+    - 117756
+    - 117756
+  label: 二　別辨作意修
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-177
+    span:
+    - body
+    - 119525
+    - 119525
+  label: 己　差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-178
+    span:
+    - body
+    - 120427
+    - 120427
+  label: 庚　相攝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-179
+    span:
+    - body
+    - 120725
+    - 120725
+  label: 辛　所治
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-180
+    span:
+    - body
+    - 120915
+    - 120915
+  label: 壬　勝利
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-181
+    span:
+    - body
+    - 121501
+    - 121501
+  label: 癸　抉擇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-182
+    span:
+    - body
+    - 121846
+    - 121846
+  label: 第二項　結頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-183
+    span:
+    - body
+    - 121907
+    - 121907
+  label: 第六章　彼修差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-184
+    span:
+    - body
+    - 121914
+    - 121914
+  label: 第一節　建立十地
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-185
+    span:
+    - body
+    - 124060
+    - 124060
+  label: 第二節　十地名義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-186
+    span:
+    - body
+    - 125211
+    - 125211
+  label: 第三節　辨得差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-187
+    span:
+    - body
+    - 125752
+    - 125752
+  label: 第四節　辨修習
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-188
+    span:
+    - body
+    - 125758
+    - 125758
+  label: 第一項　修止觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-189
+    span:
+    - body
+    - 126734
+    - 126734
+  label: 第二項　修十度
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-190
+    span:
+    - body
+    - 127849
+    - 127849
+  label: 第五節　修習位時
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-191
+    span:
+    - body
+    - 127856
+    - 127856
+  label: 第一項　長行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-192
+    span:
+    - body
+    - 128622
+    - 128622
+  label: 第二項　偈頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-193
+    span:
+    - body
+    - 128812
+    - 128812
+  label: 第七章　三增上學
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-194
+    span:
+    - body
+    - 128819
+    - 128819
+  label: 第一節　增上戒學
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-195
+    span:
+    - body
+    - 128826
+    - 128826
+  label: 第一項　出戒說處
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-196
+    span:
+    - body
+    - 129047
+    - 129047
+  label: 第二項　辨四殊勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-197
+    span:
+    - body
+    - 129054
+    - 129054
+  label: 甲　總標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-198
+    span:
+    - body
+    - 129119
+    - 129119
+  label: 乙　差別殊勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-199
+    span:
+    - body
+    - 129546
+    - 129546
+  label: 丙　共不共學處殊勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-200
+    span:
+    - body
+    - 130406
+    - 130406
+  label: 丁　廣大殊勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-201
+    span:
+    - body
+    - 130667
+    - 130667
+  label: 戊　甚深殊勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-202
+    span:
+    - body
+    - 131305
+    - 131305
+  label: 己　結
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-203
+    span:
+    - body
+    - 131355
+    - 131355
+  label: 第三項　指餘廣說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-204
+    span:
+    - body
+    - 131507
+    - 131507
+  label: 第二節　增上心學
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-205
+    span:
+    - body
+    - 131514
+    - 131514
+  label: 第一項　標差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-206
+    span:
+    - body
+    - 131637
+    - 131637
+  label: 第二項　辨差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-207
+    span:
+    - body
+    - 131643
+    - 131643
+  label: 甲　所緣差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-208
+    span:
+    - body
+    - 131709
+    - 131709
+  label: 乙　種種差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-209
+    span:
+    - body
+    - 132022
+    - 132022
+  label: 丙　對治差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-210
+    span:
+    - body
+    - 132276
+    - 132276
+  label: 丁　堪能差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-211
+    span:
+    - body
+    - 132372
+    - 132372
+  label: 戊　引發差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-212
+    span:
+    - body
+    - 132432
+    - 132432
+  label: 己　作業差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-213
+    span:
+    - body
+    - 132437
+    - 132437
+  label: 一　引發神通業
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-214
+    span:
+    - body
+    - 132867
+    - 132867
+  label: 二　引發難行業
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-215
+    span:
+    - body
+    - 132873
+    - 132873
+  label: (一)　正明十種難行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-216
+    span:
+    - body
+    - 133643
+    - 133643
+  label: (二)　廣辨隨覺難行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-217
+    span:
+    - body
+    - 133650
+    - 133650
+  label: (1)　約六度釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-218
+    span:
+    - body
+    - 134965
+    - 134965
+  label: (2)　約十惡釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-219
+    span:
+    - body
+    - 135538
+    - 135538
+  label: (3)　約甚深佛法釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-220
+    span:
+    - body
+    - 136034
+    - 136034
+  label: 三　引發四種業
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-221
+    span:
+    - body
+    - 136168
+    - 136168
+  label: 第三節　增上慧學
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-222
+    span:
+    - body
+    - 136175
+    - 136175
+  label: 第一項　安立相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-223
+    span:
+    - body
+    - 136181
+    - 136181
+  label: 甲　標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-224
+    span:
+    - body
+    - 136396
+    - 136396
+  label: 乙　釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-225
+    span:
+    - body
+    - 136398
+    - 136398
+  label: 一　略釋自性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-226
+    span:
+    - body
+    - 136910
+    - 136910
+  label: 二　別釋諸門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-227
+    span:
+    - body
+    - 136915
+    - 136915
+  label: (一)　自性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-228
+    span:
+    - body
+    - 137098
+    - 137098
+  label: (二)　所依
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-229
+    span:
+    - body
+    - 137400
+    - 137400
+  label: (三)　因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-230
+    span:
+    - body
+    - 137494
+    - 137494
+  label: (四)　所緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-231
+    span:
+    - body
+    - 137627
+    - 137627
+  label: (五)　行相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-232
+    span:
+    - body
+    - 137630
+    - 137630
+  label: (1)　正釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-233
+    span:
+    - body
+    - 137751
+    - 137751
+  label: (2)　通疑難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-234
+    span:
+    - body
+    - 138195
+    - 138195
+  label: (六)　任持
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-235
+    span:
+    - body
+    - 138304
+    - 138304
+  label: (七)　助伴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-236
+    span:
+    - body
+    - 138480
+    - 138480
+  label: (八)　異熟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-237
+    span:
+    - body
+    - 138715
+    - 138715
+  label: (九)　等流
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-238
+    span:
+    - body
+    - 138814
+    - 138814
+  label: (十)　出離
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-239
+    span:
+    - body
+    - 138909
+    - 138909
+  label: (十一)　至究竟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-240
+    span:
+    - body
+    - 139078
+    - 139078
+  label: (十二)　加行無分別後得勝利
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-241
+    span:
+    - body
+    - 139566
+    - 139566
+  label: (十三)　差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-242
+    span:
+    - body
+    - 140199
+    - 140199
+  label: (十四)　無分別後得譬喻
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-243
+    span:
+    - body
+    - 140519
+    - 140519
+  label: (十五)　無功用作事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-244
+    span:
+    - body
+    - 140755
+    - 140755
+  label: (十六)　甚深
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-245
+    span:
+    - body
+    - 141363
+    - 141363
+  label: 第二項　辨差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-246
+    span:
+    - body
+    - 141941
+    - 141941
+  label: 第三項　引經證
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-247
+    span:
+    - body
+    - 141947
+    - 141947
+  label: 甲　阿毘達磨大乘無義教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-248
+    span:
+    - body
+    - 142927
+    - 142927
+  label: 乙　引般若波羅蜜多非處教
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-249
+    span:
+    - body
+    - 143829
+    - 143829
+  label: 第四項　顯殊勝
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-250
+    span:
+    - body
+    - 144489
+    - 144489
+  label: 第四節　釋疑難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-251
+    span:
+    - body
+    - 145376
+    - 145376
+  label: 第八章　彼果斷
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-252
+    span:
+    - body
+    - 145382
+    - 145382
+  label: 第一節　長行
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-253
+    span:
+    - body
+    - 145387
+    - 145387
+  label: 第一項　出體相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-254
+    span:
+    - body
+    - 146855
+    - 146855
+  label: 第二項　辨差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-255
+    span:
+    - body
+    - 146861
+    - 146861
+  label: 甲　正辨差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-256
+    span:
+    - body
+    - 147807
+    - 147807
+  label: 乙　簡別失德
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-257
+    span:
+    - body
+    - 148327
+    - 148327
+  label: 第二節　偈頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-258
+    span:
+    - body
+    - 148332
+    - 148332
+  label: 第一項　轉依解脫義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-259
+    span:
+    - body
+    - 148545
+    - 148545
+  label: 第二項　涅槃無住義
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-260
+    span:
+    - body
+    - 148874
+    - 148874
+  label: 第九章　彼果智
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-261
+    span:
+    - body
+    - 148880
+    - 148880
+  label: 第一節　出體性
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-262
+    span:
+    - body
+    - 150820
+    - 150820
+  label: 第二節　十門分別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-263
+    span:
+    - body
+    - 150827
+    - 150827
+  label: 第一項　頌標
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-264
+    span:
+    - body
+    - 150959
+    - 150959
+  label: 第二項　廣釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-265
+    span:
+    - body
+    - 150964
+    - 150964
+  label: 甲　相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-266
+    span:
+    - body
+    - 150966
+    - 150966
+  label: 一　轉依相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-267
+    span:
+    - body
+    - 151202
+    - 151202
+  label: 二　白法所成相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-268
+    span:
+    - body
+    - 151923
+    - 151923
+  label: 三　無二相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-269
+    span:
+    - body
+    - 153162
+    - 153162
+  label: 四　常住相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-270
+    span:
+    - body
+    - 153421
+    - 153421
+  label: 五　不可思議相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-271
+    span:
+    - body
+    - 153630
+    - 153630
+  label: 乙　證得
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-272
+    span:
+    - body
+    - 153959
+    - 153959
+  label: 丙　自在
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-273
+    span:
+    - body
+    - 155774
+    - 155774
+  label: 丁　依止
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-274
+    span:
+    - body
+    - 156651
+    - 156651
+  label: 戊　攝持
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-275
+    span:
+    - body
+    - 157559
+    - 157559
+  label: 己　差別
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-276
+    span:
+    - body
+    - 157952
+    - 157952
+  label: 庚　德
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-277
+    span:
+    - body
+    - 157954
+    - 157954
+  label: 一　眾德相應
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-278
+    span:
+    - body
+    - 161927
+    - 161927
+  label: 二　六德相應
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-279
+    span:
+    - body
+    - 162295
+    - 162295
+  label: 辛　甚深
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-280
+    span:
+    - body
+    - 164833
+    - 164833
+  label: 壬　念
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-281
+    span:
+    - body
+    - 164835
+    - 164835
+  label: 一　正明七念
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-282
+    span:
+    - body
+    - 166065
+    - 166065
+  label: 二　別釋淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-283
+    span:
+    - body
+    - 166070
+    - 166070
+  label: (一)　具引經文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-284
+    span:
+    - body
+    - 167484
+    - 167484
+  label: (二)　十八圓滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-285
+    span:
+    - body
+    - 167590
+    - 167590
+  label: (三)　總明四德
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-286
+    span:
+    - body
+    - 167764
+    - 167764
+  label: 癸　業
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-287
+    span:
+    - body
+    - 168744
+    - 168744
+  label: 第三節　釋妨難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-288
+    span:
+    - body
+    - 168750
+    - 168750
+  label: 第一項　釋說一乘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-289
+    span:
+    - body
+    - 170003
+    - 170003
+  label: 第二項　釋同時有多佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-290
+    span:
+    - body
+    - 170224
+    - 170224
+  label: 第三項　釋法身涅槃不涅槃
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-291
+    span:
+    - body
+    - 170386
+    - 170386
+  label: 第四項　釋受用身非自性身
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-292
+    span:
+    - body
+    - 171093
+    - 171093
+  label: 第五項　釋變化身非自性身
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-293
+    span:
+    - body
+    - 172523
+    - 172523
+  label: 第六項　解二身常
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-294
+    span:
+    - body
+    - 173043
+    - 173043
+  label: 第七項　釋化身非畢竟住
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-295
+    span:
+    - body
+    - 173774
+    - 173774
+  label: 第八項　釋成佛要作功用
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0583_Y_001-mulu-296
+    span:
+    - body
+    - 174084
+    - 174084
+  label: 第十章　結說
+  type: mulu
+  level: 1
+hash: sha256:5b6956540f33662aaa2fbd9292b283593ac4d3f0a4e78d87958f41716cdb1a86
