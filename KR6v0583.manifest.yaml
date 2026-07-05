@@ -19,9 +19,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0583_000.yaml, hash: 'sha256:b823ad29012b6df4a2cf409355c4ad7fa9b66ffc2905fb10a857209258218277'}
-  - {seq: 1, filename: KR6v0583_001.yaml, hash: 'sha256:bbb90bb6e95a6814466af0fd8376799034800002adcdfe7b8e4be55b4d671ab2'}
+  - {seq: 1, filename: KR6v0583_001.yaml, hash: 'sha256:bb162f2ed4e39ddd03d6f2b9ff5ac080fdead7af5342557aae6ad0f65148bda2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0583_001.markers.yaml, hash: 'sha256:9c1e97231e93c79aacad2786f35eba788875e2b2db2a7076fc63f825e159ae11'}
+  - {seq: 0, role: markers, filename: assets/KR6v0583_000.markers.yaml, hash: 'sha256:e19447f24f4386b1c1ec7fc88bc13c98003df560e0df19cb96c81f6f34529ebe'}
+  - {seq: 1, role: markers, filename: assets/KR6v0583_001.markers.yaml, hash: 'sha256:7a56d8b753500fbb84bbacb144c8dea19db8ef27b29d1dcc53aac37e269cd0dc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -2993,7 +2994,4 @@ table_of_contents:
   label: 第十章　結說
   type: mulu
   level: 1
-hash: sha256:609f910d7f098c7ef5ca9f212089c0bb79096495fceefc1c5d40a046c75c7913
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:46f863eb81dc2ec04f4aa38d0e6514f785ced11df1ff03e52bf81b8aad3f8f3c
