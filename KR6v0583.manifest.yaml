@@ -22,7 +22,7 @@ assets:
   - {seq: 1, filename: KR6v0583_001.yaml, hash: 'sha256:0c36e35c23be83867013e367d439f58860dda18cdd81bb47c17f6e5db14cbabc'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0583_000.markers.yaml, hash: 'sha256:e19447f24f4386b1c1ec7fc88bc13c98003df560e0df19cb96c81f6f34529ebe'}
-  - {seq: 1, role: markers, filename: assets/KR6v0583_001.markers.yaml, hash: 'sha256:9a4341162843e15c74f69c6284995ea13f60008361317b4cadd8fece18c9b1e6'}
+  - {seq: 1, role: markers, filename: assets/KR6v0583_001.markers.yaml, hash: 'sha256:194fa3f049d95ec5f83abda68f14565fd10c480ee72dbe9d254de09d1ae6f94e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -2994,7 +2994,7 @@ table_of_contents:
   label: 第十章　結說
   type: mulu
   level: 1
-hash: sha256:cd9088956dc1814b155dea5f46026c28f15741d3147dc40d6884a4ca3a06ba63
+hash: sha256:1fbeb09d093f62bfe17bbf80c16d3916b0cab2718d0541c70978cd2931f4507a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
